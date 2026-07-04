@@ -1,0 +1,7 @@
+flask==3.0.3
+flask-cors==4.0.1
+psutil==5.9.8
+mss==9.0.1
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+httpx==0.24.1
